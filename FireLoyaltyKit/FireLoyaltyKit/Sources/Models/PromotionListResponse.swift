@@ -12,6 +12,7 @@ public struct PromotionListResponse: Codable {
     public let  status: String?
     public let  news: [PromotionDetailModel]?
     public let  featured: [PromotionDetailModel]?
+    public let  featured_promotions: [PromotionDetailModel]?
     public let  message: String?
     
     public let starts: Int?
