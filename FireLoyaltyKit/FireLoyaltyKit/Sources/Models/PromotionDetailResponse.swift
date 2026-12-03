@@ -31,6 +31,7 @@ public struct PromotionDetailModel: Codable ,Identifiable{
     public let  created_at: String?
     public let  mall: Int?
     public let  share_link: String?
+    public let  open_link: Bool?
     
     
 }
